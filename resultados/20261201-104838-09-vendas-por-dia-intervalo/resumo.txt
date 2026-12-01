@@ -1,0 +1,17 @@
+Medição: 09-vendas-por-dia-intervalo
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        1670
+Requisições/s:      25.48
+Tempo de resposta:  mediana 320.5 ms | p95 2128.0 ms | p99 11304.4 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               434       199.5 ms      1030.1 ms     1895.1 ms     0.0%    
+cliente-por-email     245       198.0 ms      1199.8 ms     1694.0 ms     0.0%    
+pedidos-do-cliente    356       479.2 ms      1639.1 ms     2900.3 ms     0.0%    
+pedidos-por-status    238       419.3 ms      1701.2 ms     2897.2 ms     0.0%    
+busca-produtos        247       340.0 ms      1205.9 ms     1601.2 ms     0.0%    
+vendas-por-dia        120       1923.0 ms     3113.0 ms     4310.3 ms     0.0%    
+top-produtos          30        11534.8 ms    13418.9 ms    13737.4 ms    0.0%    
