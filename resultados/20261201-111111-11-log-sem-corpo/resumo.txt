@@ -1,0 +1,17 @@
+Medição: 11-log-sem-corpo
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        4702
+Requisições/s:      77.45
+Tempo de resposta:  mediana 187.5 ms | p95 867.4 ms | p99 1297.1 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               1226      108.9 ms      405.6 ms      558.5 ms      0.0%    
+cliente-por-email     683       105.1 ms      405.4 ms      534.6 ms      0.0%    
+pedidos-do-cliente    971       203.1 ms      603.1 ms      801.3 ms      0.0%    
+pedidos-por-status    681       198.9 ms      584.8 ms      773.0 ms      0.0%    
+busca-produtos        695       217.4 ms      508.2 ms      650.3 ms      0.0%    
+vendas-por-dia        361       931.3 ms      1425.9 ms     1603.0 ms     0.0%    
+top-produtos          85        109.8 ms      401.5 ms      574.1 ms      0.0%    
