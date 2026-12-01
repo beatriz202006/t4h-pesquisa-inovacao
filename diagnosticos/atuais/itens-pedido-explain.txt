@@ -1,0 +1,11 @@
+                                                                  QUERY PLAN                                                                  
+----------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using idx_itens_pedido_pedido_id_id on itens_pedido  (cost=0.43..13.75 rows=4 width=20) (actual time=0.313..0.314 rows=2 loops=1)
+   Index Cond: (pedido_id = 1)
+   Buffers: shared hit=3 read=1
+ Planning:
+   Buffers: shared hit=88
+ Planning Time: 0.266 ms
+ Execution Time: 0.337 ms
+(7 rows)
+
