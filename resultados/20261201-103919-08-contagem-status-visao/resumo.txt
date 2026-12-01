@@ -1,0 +1,17 @@
+Medição: 08-contagem-status-visao
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        1686
+Requisições/s:      25.50
+Tempo de resposta:  mediana 391.2 ms | p95 1918.3 ms | p99 12017.1 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               436       215.7 ms      696.5 ms      1201.6 ms     0.0%    
+cliente-por-email     252       250.9 ms      884.9 ms      1504.2 ms     0.0%    
+pedidos-do-cliente    354       506.5 ms      1527.9 ms     2100.6 ms     0.0%    
+pedidos-por-status    242       496.5 ms      1681.3 ms     2120.4 ms     0.0%    
+busca-produtos        249       377.9 ms      899.6 ms      1420.7 ms     0.0%    
+vendas-por-dia        122       1601.1 ms     2820.0 ms     3398.3 ms     0.0%    
+top-produtos          31        12102.2 ms    14524.9 ms    15175.3 ms    0.0%    
