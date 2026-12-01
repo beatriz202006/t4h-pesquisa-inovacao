@@ -1,0 +1,14 @@
+# Equivalência entre a API original e o código final (400 URLs sorteadas)
+# Executado fora do Docker, em PostgreSQL 16 local com os mesmos scripts banco/01 e 02, pelo assistente de IA usado no trabalho.
+# Referência: api/ do commit b62484f (estado original). Candidata: código final dos experimentos 05 a 11.
+# Prova equivalência de respostas, NÃO desempenho: nenhum tempo deste ambiente entra no artigo.
+
+   40  /clientes/:n
+   80  /clientes
+   40  /clientes/:n/pedidos
+   80  /pedidos
+   40  /produtos/busca
+   40  /relatorios/vendas-por-dia
+   80  /relatorios/top-produtos
+
+Equivalência: 400 URLs, respostas idênticas (status e corpo byte a byte).

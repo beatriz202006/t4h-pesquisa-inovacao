@@ -1,0 +1,14 @@
+# Só para diagnóstico: liga o pg_stat_statements, que mostra quais consultas gastam mais tempo no banco.
+# Não faz parte de nenhuma medição de antes/depois (o módulo acrescenta um pouco de custo).
+#
+#   docker compose -f docker-compose.yml -f docker-compose.diag.yml up -d
+#   docker compose exec -T banco psql -U loja -d loja -c "CREATE EXTENSION IF NOT EXISTS pg_stat_statements"
+#   docker compose exec -T banco psql -U loja -d loja -c "SELECT pg_stat_statements_reset()"
+#   scripts/medir.sh diag-pgss
+#   diagnosticos/coletar.sh diagnosticos/pg-stat-statements.sql diagnosticos/pg-stat-statements-antes.txt
+#   docker compose up -d        # volta à configuração normal (os dados são mantidos)
+#
+# Atenção: este arquivo substitui o "command" do banco. Use só no estado em que o compose não tem outro "command".
+services:
+  banco:
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "pg_stat_statements.track=all"]
