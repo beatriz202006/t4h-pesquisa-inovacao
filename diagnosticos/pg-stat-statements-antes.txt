@@ -1,0 +1,16 @@
+# data: 2026-12-01 09:57:56 -0300
+# commit: 1e9c4f7
+# entrada: diagnosticos/pg-stat-statements.sql
+
+Expanded display is off.
+                                                    consulta                                                    | chamadas | tempo_total_ms | pct_do_total | media_ms | linhas 
+----------------------------------------------------------------------------------------------------------------+----------+----------------+--------------+----------+--------
+ SELECT * FROM pedidos WHERE status = $1 ORDER BY criado_em DESC, id DESC LIMIT $2 OFFSET $3                    |      144 |         378981 |         34.6 |  2631.81 |   2880
+ SELECT count(*) AS total FROM pedidos WHERE status = $1                                                        |      144 |         235816 |         21.5 |  1637.61 |    144
+ SELECT pr.id, pr.nome, pr.categoria, sum(i.quantidade) AS unidades, sum(i.quantidade * i.preco_unitario_centav |       23 |         228500 |         20.9 |  9934.77 |    265
+ SELECT p.id AS pedido_id, p.criado_em, p.observacoes, i.quantidade, i.preco_unitario_centavos FROM pedidos p J |       65 |         202535 |         18.5 |  3115.92 | 827427
+ SELECT * FROM produtos WHERE nome ILIKE $2 || $1 || $3 ORDER BY nome, id LIMIT $4                              |      155 |          37997 |          3.5 |   245.14 |   3080
+ SELECT p.id AS pedido_id, p.status, p.criado_em, ip.id AS item_id, ip.produto_id, ip.quantidade, ip.preco_unit |      201 |           5861 |          0.5 |    29.16 |   2955
+ SELECT * FROM clientes WHERE id = $1                                                                           |      453 |           4384 |          0.4 |     9.68 |    451
+ SELECT * FROM clientes WHERE lower(email) = lower($1) ORDER BY id                                              |      136 |           1819 |          0.2 |    13.37 |    135
+

@@ -1,0 +1,17 @@
+Medição: diag-pgss
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        819
+Requisições/s:      13.05
+Tempo de resposta:  mediana 307.6 ms | p95 6288.3 ms | p99 14064.2 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               219       195.6 ms      301.6 ms      389.1 ms      0.0%    
+cliente-por-email     112       196.0 ms      298.2 ms      397.2 ms      0.0%    
+pedidos-do-cliente    174       394.8 ms      595.0 ms      608.7 ms      0.0%    
+pedidos-por-status    120       4954.5 ms     8138.8 ms     18342.9 ms    0.0%    
+busca-produtos        130       478.2 ms      696.7 ms      943.8 ms      0.0%    
+vendas-por-dia        53        3430.7 ms     6171.8 ms     8571.7 ms     0.0%    
+top-produtos          11        19215.1 ms    24894.0 ms    26333.5 ms    0.0%    
