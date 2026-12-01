@@ -1,0 +1,17 @@
+Medição: 10-top-produtos-visao
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        4632
+Requisições/s:      76.46
+Tempo de resposta:  mediana 185.3 ms | p95 920.4 ms | p99 1239.7 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               1210      102.5 ms      407.8 ms      556.9 ms      0.0%    
+cliente-por-email     672       101.3 ms      428.0 ms      576.2 ms      0.0%    
+pedidos-do-cliente    953       202.6 ms      675.1 ms      880.3 ms      0.0%    
+pedidos-por-status    666       197.4 ms      616.2 ms      805.9 ms      0.0%    
+busca-produtos        691       211.5 ms      535.2 ms      694.6 ms      0.0%    
+vendas-por-dia        355       1005.8 ms     1383.9 ms     1582.7 ms     0.0%    
+top-produtos          85        98.3 ms       473.3 ms      521.3 ms      0.0%    
