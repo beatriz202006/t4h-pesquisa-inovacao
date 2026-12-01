@@ -1,0 +1,17 @@
+Medição: 04b-estado-inicial
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        747
+Requisições/s:      11.87
+Tempo de resposta:  mediana 301.1 ms | p95 7435.6 ms | p99 17288.9 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               201       190.8 ms      298.0 ms      394.2 ms      0.0%    
+cliente-por-email     107       190.9 ms      302.8 ms      425.4 ms      0.0%    
+pedidos-do-cliente    157       393.0 ms      595.3 ms      795.9 ms      0.0%    
+pedidos-por-status    105       4481.3 ms     12618.4 ms    16744.8 ms    0.0%    
+busca-produtos        119       392.5 ms      599.5 ms      794.8 ms      0.0%    
+vendas-por-dia        49        6117.1 ms     9387.2 ms     9682.9 ms     0.0%    
+top-produtos          9         19100.6 ms    48585.5 ms    52679.4 ms    0.0%    
