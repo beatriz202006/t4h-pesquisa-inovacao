@@ -11,6 +11,8 @@ services:
       POSTGRES_HOST_AUTH_METHOD: trust
       TZ: UTC
       PGTZ: UTC
+    # Com 1 CPU de limite, workers paralelos disputam o mesmo núcleo (ver diagnosticos/).
+    command: ["postgres", "-c", "max_parallel_workers_per_gather=0"]
     ports:
       - "127.0.0.1:5432:5432"
     volumes:
