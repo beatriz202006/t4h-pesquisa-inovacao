@@ -1,0 +1,5 @@
+container                            amostras  cpu_media    cpu_max    mem_media      mem_max
+desafio-performance-api-1                  31      12,9%       9,0%     33,6 MiB     42,0 MiB
+desafio-performance-banco-1                31      97,1%      99,0%    277,0 MiB    318,0 MiB
+
+cpu_percentual: 100% = 1 CPU inteira.

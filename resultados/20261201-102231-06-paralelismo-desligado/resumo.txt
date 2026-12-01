@@ -1,0 +1,17 @@
+Medição: 06-paralelismo-desligado
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        958
+Requisições/s:      15.41
+Tempo de resposta:  mediana 690.6 ms | p95 3497.1 ms | p99 11330.9 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               255       404.9 ms      1095.5 ms     1574.1 ms     0.0%    
+cliente-por-email     144       392.6 ms      1000.9 ms     1383.0 ms     0.0%    
+pedidos-do-cliente    201       992.8 ms      2226.6 ms     2902.7 ms     0.0%    
+pedidos-por-status    137       2789.7 ms     10923.5 ms    11360.8 ms    0.0%    
+busca-produtos        148       496.8 ms      1404.0 ms     2167.9 ms     0.0%    
+vendas-por-dia        59        1932.6 ms     3039.9 ms     3438.5 ms     0.0%    
+top-produtos          14        11410.0 ms    13012.5 ms    13333.8 ms    0.0%    
