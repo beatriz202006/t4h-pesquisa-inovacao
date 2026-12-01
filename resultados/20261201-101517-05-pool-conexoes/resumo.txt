@@ -1,0 +1,17 @@
+Medição: 05-pool-conexoes
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        848
+Requisições/s:      13.57
+Tempo de resposta:  mediana 817.7 ms | p95 4323.5 ms | p99 9505.3 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               225       488.5 ms      1196.9 ms     1399.7 ms     0.0%    
+cliente-por-email     125       501.6 ms      1402.6 ms     1694.5 ms     0.0%    
+pedidos-do-cliente    182       1095.9 ms     2387.2 ms     2727.4 ms     0.0%    
+pedidos-por-status    120       3203.7 ms     8862.7 ms     11694.4 ms    0.0%    
+busca-produtos        131       689.7 ms      1530.6 ms     1934.1 ms     0.0%    
+vendas-por-dia        52        2637.5 ms     5250.4 ms     6355.4 ms     0.0%    
+top-produtos          13        7903.7 ms     13934.0 ms    15024.7 ms    0.0%    
