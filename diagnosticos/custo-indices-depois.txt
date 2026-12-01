@@ -1,0 +1,71 @@
+# data: 2026-12-01 14:50:50 -0300
+# commit: 61eb115
+# entrada: diagnosticos/custo-indices.sql
+
+===== Tamanho de tabelas e indices =====
+               objeto               |        tipo         |  tamanho   
+------------------------------------+---------------------+------------
+ pedidos                            | tabela              | 163 MB
+ itens_pedido                       | tabela              | 75 MB
+ idx_itens_pedido_pedido_id_id      | indice              | 32 MB
+ itens_pedido_pkey                  | indice              | 32 MB
+ idx_pedidos_status_data_id         | indice              | 21 MB
+ idx_pedidos_cliente_data_id        | indice              | 19 MB
+ pedidos_pkey                       | indice              | 11 MB
+ idx_pedidos_criado_em              | indice              | 11 MB
+ clientes                           | tabela              | 9248 kB
+ idx_clientes_email_lower           | indice              | 4792 kB
+ clientes_pkey                      | indice              | 2208 kB
+ mv_receita_por_produto             | visao materializada | 1688 kB
+ produtos                           | tabela              | 1520 kB
+ idx_mv_receita_por_produto_ranking | indice              | 608 kB
+ produtos_pkey                      | indice              | 456 kB
+ idx_mv_receita_por_produto_id      | indice              | 440 kB
+ idx_mv_pedidos_por_status          | indice              | 16 kB
+ mv_pedidos_por_status              | visao materializada | 8192 bytes
+(18 rows)
+
+
+===== Custo de escrita: inserir 200.000 pedidos =====
+(tempo da linha "Time" logo abaixo de cada INSERT; menor = mais barato)
+Timing is on.
+CREATE TABLE
+Time: 5.324 ms
+ALTER TABLE
+Time: 3.273 ms
+Sem indices secundarios:
+INSERT 0 200000
+Time: 393.518 ms
+CREATE TABLE
+Time: 2.570 ms
+ALTER TABLE
+Time: 2.833 ms
+CREATE INDEX
+Time: 1.574 ms
+CREATE INDEX
+Time: 1.768 ms
+CREATE INDEX
+Time: 2.617 ms
+Com os 3 indices secundarios de pedidos (cliente, status, criado_em):
+INSERT 0 200000
+Time: 1426.087 ms (00:01.426)
+
+===== Custo de escrita: inserir 600.000 itens de pedido =====
+CREATE TABLE
+Time: 1.587 ms
+ALTER TABLE
+Time: 3.196 ms
+Sem indice secundario:
+INSERT 0 600000
+Time: 890.777 ms
+CREATE TABLE
+Time: 5.515 ms
+ALTER TABLE
+Time: 4.626 ms
+CREATE INDEX
+Time: 2.084 ms
+Com o indice (pedido_id, id):
+INSERT 0 600000
+Time: 1325.155 ms (00:01.325)
+Timing is off.
+DROP TABLE
