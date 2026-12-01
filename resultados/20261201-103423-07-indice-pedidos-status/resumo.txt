@@ -1,0 +1,17 @@
+Medição: 07-indice-pedidos-status
+Carga: 20 usuários virtuais por 60s
+
+Requisições:        1622
+Requisições/s:      25.05
+Tempo de resposta:  mediana 398.0 ms | p95 1929.1 ms | p99 12154.8 ms
+Erros:              0.00%
+
+Por rota:
+rota                  req       mediana       p95           p99           erros   
+cliente               419       268.6 ms      811.5 ms      1583.5 ms     0.0%    
+cliente-por-email     241       269.4 ms      894.0 ms      1600.4 ms     0.0%    
+pedidos-do-cliente    346       500.4 ms      1433.1 ms     2080.2 ms     0.0%    
+pedidos-por-status    234       606.5 ms      1935.6 ms     2104.4 ms     0.0%    
+busca-produtos        240       393.5 ms      784.3 ms      1069.2 ms     0.0%    
+vendas-por-dia        114       1611.0 ms     2792.5 ms     3658.1 ms     0.0%    
+top-produtos          28        12481.6 ms    13990.4 ms    14193.5 ms    0.0%    
